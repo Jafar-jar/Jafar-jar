@@ -11,8 +11,6 @@
 
 ## 📊 GitHub Stats
 
-[![Alireza's GitHub Stats](https://github-readme-stats.vercel.app/api?username=jafar-jar&show_icons=false&theme=dark&count_private=true)](https://github.com/Jafar-jar)  
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jafar-jar&layout=compact&theme=dark)](https://github.com/Jafar-jar)  
 [![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=jafar-jar&theme=dark)](https://github.com/Jafar-jar)
 
 ---
